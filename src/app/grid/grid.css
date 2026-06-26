@@ -1,0 +1,48 @@
+.container {
+  max-width: 1140px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+}
+
+.row {
+  align-items: center;
+  gap: 2rem;
+}
+
+.col {
+  flex: 1;
+  text-align: left !important;
+}
+
+.col img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  display: block;
+  margin: 0 auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.col img:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.col:not(:has(img)) {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #57606f;
+  font-weight: 400;
+  padding: 1rem;
+}
+
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+  .col {
+    text-align: center !important;
+  }
+}

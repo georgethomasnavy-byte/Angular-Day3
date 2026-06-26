@@ -1,0 +1,32 @@
+.accordion {
+  max-width: 900px;
+  margin: 2rem auto;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+.accordion-item {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  background-color: var(--bg-light);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.accordion-header.active {
+  background-color: var(--accent-color);
+  color: #0d47a1;
+}
+
+.accordion-content {
+  padding: 1.5rem;
+  background-color: #ffffff;
+  font-size: 0.95rem;
+  color: var(--text-main);
+}
